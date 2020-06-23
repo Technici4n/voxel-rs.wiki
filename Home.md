@@ -7,8 +7,11 @@ The client is the interface between the game and the player.
 It is mainly responsible for rendering the game and collecting the inputs of the player.
 
 # Server
-The server manages how the game plays out. It generates and stores chunks, manages player movement, computes the light levels, 
-handles game physics.
+The server manages how the game plays out. It
+* generates and stores chunks,
+* manages player movement,
+* [[computes the light levels|Chunk light calculation]],
+* handles game physics.
 
 # Code structure
 The project is divided in 4 crates:
